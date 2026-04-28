@@ -34,17 +34,17 @@ We've improved every year (94.24% in 2021 → 97.14% in 2024) and beat the 97% t
 
 France's on-time rate has been below average every year in our data. The gap to top performers like Canada (97.96% in 2024) is 2.5 percentage points. The consistency of the gap suggests this is a pattern, not bad luck.
 
-**Recommendation:** Review French logistics in Q1 2025 — carrier contracts, warehouse priorities, and customs handling.
+**Recommendation:** Review French logistics in Q1 2025 (e.g.carrier contracts, warehouse priorities, and customs handling)
 
 ### 3. Bikes are the main driver of low performance
 
-Bikes have the lowest on-time rate in every country. Germany × Bikes is the weakest combination in our matrix at 94.52%, with France × Bikes the second lowest at 94.92%.
+Bikes have the lowest on-time rate in 4 of our 6 markets, including all 3 of our European markets. Germany × Bikes is the weakest combination in our matrix at 94.52%, with France × Bikes the second lowest at 94.92%.
 
-**Recommendation:** Investigate whether shipping for bikes (size, packaging, carrier choice) is causing late deliveries. Consider piloting a dedicated bike fulfillment process in Germany. If successful, scale to France.
+**Recommendation:** Investigate whether shipping for bikes (size, packaging, carrier choice) is causing late deliveries. Consider piloting a bike fulfillment process in Germany. If successful, scale to France.
 
 ### 4. A few customers carry most of the operational risk
 
-The top 5 customers with the highest number of late deliveries account for around 11% of all late deliveries. Improving these 5 customers to a realistic 97% on-time rate would lift our overall rate from 97.14% to 97.29% (see the What-If panel in the dashboard).
+The top 5 customers with the highest number of late deliveries account for around 11% of all late deliveries. Improving these 5 customers to a realistic 97% on-time rate would increase our overall rate from 97.14% to 97.29% (see the What-If panel in the dashboard).
 
 **Recommendation:** Assign these 5 accounts to a dedicated customer success owner with weekly performance reviews and direct help when issues happen.
 
@@ -55,7 +55,7 @@ The dashboard supports three concrete operations decisions each month:
 ### 1. Account management priorities
 
 **Decision:** Which customers should the operations and customer success teams focus on this month?
-**Where to look:** Customer table, sorted by late delivery revenue. Red cells highlight the customers who need action.
+**Where to look:** Customer table, sorted by number of late delivery.
 
 ### 2. Where to invest resources
 
@@ -84,7 +84,7 @@ Uploaded the raw CSV files into Databricks.
 Created DAX measures, time-intelligence measures, and what-if parameters.
 
 ### Visualisation (Power BI)
-Built all dashboard visuals in Power BI. The dashboard allows users to explore on-time performance across year, country, category, and product dimensions.
+Built all visuals in Power BI.
 
 ## Caveats
 
